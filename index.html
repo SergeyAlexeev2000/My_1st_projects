@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Simple Calculator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="calc" role="application" aria-label="Calculator">
+    <div class="display">
+      <div id="expr" class="expr">0</div>
+      <div id="result" class="result">0</div>
+    </div>
+
+    <div class="keys" id="keys">
+      <button data-key="AC" class="danger">AC</button>
+      <button data-key="BACK">←</button>
+      <button data-key="(">(</button>
+      <button data-key=")">)</button>
+
+      <button data-key="7">7</button>
+      <button data-key="8">8</button>
+      <button data-key="9">9</button>
+      <button data-key="÷" class="op">÷</button>
+
+      <button data-key="4">4</button>
+      <button data-key="5">5</button>
+      <button data-key="6">6</button>
+      <button data-key="×" class="op">×</button>
+
+      <button data-key="1">1</button>
+      <button data-key="2">2</button>
+      <button data-key="3">3</button>
+      <button data-key="−" class="op">−</button>
+
+      <button data-key="0" class="span-2">0</button>
+      <button data-key=".">.</button>
+      <button data-key="+" class="op">+</button>
+
+      <button data-key="=" class="equals span-4">=</button>
+    </div>
+  </main>
+
+  <script src="calculator_app.js"></script>
+</body>
+</html>
